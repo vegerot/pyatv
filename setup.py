@@ -42,7 +42,7 @@ setup(
     test_suite='tests',
     keywords=['apple', 'tv'],
     setup_requires=['pytest-runner'],
-    tests_require=['tox', 'pytest==5.1.3'],
+    tests_require=['tox', 'pytest==9.0.3'],
     entry_points={
         'console_scripts': [
             'atvremote = pyatv.__main__:main'
